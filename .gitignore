@@ -34,3 +34,6 @@ Thumbs.db
 # Python specific
 pip-wheel-metadata/
 *.egg
+
+.vscode/settings.json
+.vscode/tasks.json
